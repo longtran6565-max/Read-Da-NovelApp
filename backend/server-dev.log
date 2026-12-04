@@ -1,0 +1,10 @@
+
+> read-da-novel-app-backend@1.0.0 start
+> node src/server.js
+
+NovelReader backend is running on port 3000
+GET /api/health 200 4ms
+GET /api/novels/featured 200 26ms
+POST /api/auth/login 200 91ms
+POST /api/auth/login 200 126ms
+GET /api/auth/me 200 11ms

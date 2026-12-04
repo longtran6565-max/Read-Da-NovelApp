@@ -1,0 +1,12 @@
+{
+  "extends": ["expo"],
+  "rules": {
+    "no-unused-vars": ["warn", { "argsIgnorePattern": "^_", "varsIgnorePattern": "^_" }],
+    "no-console": "warn",
+    "max-depth": ["warn", 3],
+    "complexity": ["warn", 10],
+    "consistent-return": "warn",
+    "no-else-return": "warn"
+  }
+}
+
